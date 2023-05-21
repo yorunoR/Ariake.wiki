@@ -41,6 +41,6 @@ ChatGPT
 処理のフィードバック  
 処理の関係性を保存（どう使うかは不明）
 
-# tool
+# Tools
 state: genserver  
 command: genstage
