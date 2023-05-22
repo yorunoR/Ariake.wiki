@@ -19,6 +19,7 @@ GPT-4-32Kを使うのが適切だが、ひとまず価格を考慮し保留。
 
 ### リストアップ
 [Google Custom Search JSON API](https://developers.google.com/custom-search/json-api/v1/overview?hl=ja)
+https://developers.google.com/custom-search/v1/reference/rest/v1/cse/list?hl=ja
 
 ### WEBスクレイパー
 ここから処理分岐  
