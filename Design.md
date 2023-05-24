@@ -45,3 +45,6 @@ ChatGPT
 # Tools
 state: genserver  
 command: genstage
+
+# Reference
+langchain/agents/conversational/prompt.py
